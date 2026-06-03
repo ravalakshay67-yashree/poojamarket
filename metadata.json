@@ -1,0 +1,6 @@
+{
+  "name": "Gor Ada",
+  "description": "A modern and sacred marketplace connecting users with authentic Pandit Jis for booking Havans, Lagan Vidhi, Sanskar ceremonies, and festivals. Features secure mock wallet integration and live slots booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
